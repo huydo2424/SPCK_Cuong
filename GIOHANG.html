@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giỏ Hàng</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff7f0;
+      margin: 0;
+      padding: 0;
+    }
+
+    .cart-container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #ffe1dc;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255, 85, 0, 0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff4500;
+    }
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      background: #fff0e5;
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .cart-item img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-right: 15px;
+    }
+
+    .item-details h3 {
+      margin: 0;
+      color: #cc3300;
+    }
+
+    .item-details p {
+      margin: 5px 0 0;
+      color: #dd5500;
+    }
+
+    .remove-btn {
+      margin-left: auto;
+      background-color: #ff6347;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .remove-btn:hover {
+      background-color: #ff3300;
+    }
+
+    .cart-total {
+      text-align: right;
+      margin-top: 20px;
+    }
+
+    .checkout-btn {
+      background-color: #ff4500;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .checkout-btn:hover {
+      background-color: #cc3300;
+    }
+  </style>
+</head>
+<body>
+  <div class="cart-container">
+    <h1>Giỏ Hàng của Bạn</h1>
+    <div class="cart-item">
+      <img src="https://via.placeholder.com/100" alt="Sản phẩm" />
+      <div class="item-details">
+        <h3>Tên Sản Phẩm</h3>
+        <p>Giá: 150.000đ</p>
+      </div>
+      <button class="remove-btn">Xóa</button>
+    </div>
+
+    <div class="cart-total">
+      <p>Tổng cộng: <strong>150.000đ</strong></p>
+      <button class="checkout-btn">Thanh Toán</button>
+    </div>
+  </div>
+  <script src="TRANGCHITIET.js"></script>
+</body>
+</html>
